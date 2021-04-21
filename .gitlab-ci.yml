@@ -1,0 +1,4 @@
+include:
+  - project: 'containerized-applications/ci-includes/iac-module'
+    ref: master
+    file: 'job-templates.yml'

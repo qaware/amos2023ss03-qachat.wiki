@@ -1,0 +1,16 @@
+formatter: markdown table
+
+sections:
+  hide:
+    - requirements
+    - providers
+
+sort:
+  enabled: true
+  by: required
+
+output:
+  file: README.md
+
+settings:
+  indent: 3
