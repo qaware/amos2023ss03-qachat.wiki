@@ -5,3 +5,9 @@ include:
   - project: 'containerized-applications/ci-includes/semantic-release'
     ref: main
     file: 'job-templates.yml'
+
+stages:
+  - pre-check
+  - validate
+  - analyse
+  - prepare-release
