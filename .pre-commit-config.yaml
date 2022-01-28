@@ -1,6 +1,6 @@
 repos:
 - repo: https://gitlab.aldidevops.com/containerized-applications/pre-commit-hooks.git
-  rev: 1.0.0
+  rev: main
   hooks:
     - id: terraform_fmt
     - id: terraform_docs

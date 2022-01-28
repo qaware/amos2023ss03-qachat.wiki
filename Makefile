@@ -1,6 +1,6 @@
 SHELL := /bin/bash
 IMAGE_REPO ?= registry.aldidevops.com/containerized-applications/ci-images/iac
-IMAGE_VERSION ?= latest
+IMAGE_VERSION ?= main
 DOCKER_CMD = docker run --rm -it -w "/data" -v $(shell pwd):/data ${IMAGE_REPO}:${IMAGE_VERSION}
 
 .PHONY: all docker-login readme tf-fmt tf-validate checkov clean

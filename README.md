@@ -1,4 +1,4 @@
-# Terraform <YOUR_MODULE_NAME> Module
+# Terraform Redis Module
 
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](https://github.com/pre-commit/pre-commit)
 
@@ -60,5 +60,23 @@ $ make all
 ## Specification
 
 <!-- BEGIN_TF_DOCS -->
+### Modules
 
+No modules.
+
+### Resources
+
+No resources.
+
+### Inputs
+
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| <a name="input_resource_group"></a> [resource\_group](#input\_resource\_group) | The resource group to use. | <pre>object({<br>    name     = string<br>    location = string<br>  })</pre> | n/a | yes |
+| <a name="input_tags"></a> [tags](#input\_tags) | The tags to associate with all resources. | `map(string)` | n/a | yes |
+| <a name="input_name_prefix"></a> [name\_prefix](#input\_name\_prefix) | Name of the acr to create and prefix for other resources. If not provided the name of the resource group will be used as a prefix. | `string` | `""` | no |
+
+### Outputs
+
+No outputs.
 <!-- END_TF_DOCS -->
