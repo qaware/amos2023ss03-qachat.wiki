@@ -1,9 +1,18 @@
 tagFormat: "${version}"
 plugins:
-  - - '@semantic-release/commit-analyzer'
+  - - "@semantic-release/commit-analyzer"
     - preset: "conventionalcommits"
-  - - '@semantic-release/release-notes-generator'
+      releaseRules:
+        - type: chore
+          release: patch
+          scope: deps
+  - - "@semantic-release/release-notes-generator"
     - preset: "conventionalcommits"
+      presetConfig:
+        types:
+          - type: chore
+            section: Chores
+            hidden: false
 verifyConditions:
   - "@semantic-release/gitlab"
 prepare: false
