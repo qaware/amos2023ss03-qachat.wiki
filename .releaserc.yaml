@@ -9,10 +9,26 @@ plugins:
   - - "@semantic-release/release-notes-generator"
     - preset: "conventionalcommits"
       presetConfig:
-        types:
-          - type: chore
-            section: Chores
-            hidden: false
+      - type: feat
+        hidden: false
+      - type: fix
+        hidden: false
+      - type: perf
+        hidden: false
+      - type: chore
+        hidden: false
+      - type: revert
+        hidden: false
+      # - type: docs
+      #   hidden: false
+      # - type: style
+      #   hidden: false
+      # - type: refactor
+      #   hidden: false
+      # - type: test
+      #   hidden: false
+      # - type: ci
+      #   hidden: false
 verifyConditions:
   - "@semantic-release/gitlab"
 prepare: false
