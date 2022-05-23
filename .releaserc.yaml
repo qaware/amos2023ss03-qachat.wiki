@@ -3,9 +3,9 @@ plugins:
   - - "@semantic-release/commit-analyzer"
     - preset: "conventionalcommits"
       releaseRules:
-        - type: chore
+        - type: build
+          scope: release
           release: patch
-          scope: deps
   - - "@semantic-release/release-notes-generator"
     - preset: "conventionalcommits"
       presetConfig:
