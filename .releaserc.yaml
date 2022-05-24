@@ -6,6 +6,9 @@ plugins:
         - type: build
           scope: release
           release: patch
+        - type: chore
+          scope: deps
+          release: patch
   - - "@semantic-release/release-notes-generator"
     - preset: "conventionalcommits"
       presetConfig:
